@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly School Timetable - Prem Kumar</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    .student-info {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 1.1em;
+      color: #34495e;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #dcdcdc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #3498db;
+      color: white;
+    }
+
+    td {
+      color: #2c3e50;
+    }
+
+    td:hover {
+      background-color: #ecf0f1;
+    }
+
+    .break {
+      background-color: #f39c12;
+      color: white;
+      font-weight: bold;
+    }
+
+    .holiday {
+      background-color: #e74c3c;
+      color: white;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+
+      th {
+        position: sticky;
+        top: 0;
+      }
+
+      td {
+        border: none;
+        border-bottom: 1px solid #ddd;
+        position: relative;
+        padding-left: 50%;
+      }
+
+      td::before {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        width: 45%;
+        white-space: nowrap;
+        font-weight: bold;
+        color: #7f8c8d;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Weekly School Timetable</h1>
+  <div class="student-info">
+    Student: M. Hamid Miya | Roll No: BSIT2022-078
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Day / Period</th>
+        <th>1st<br>(9:30–10:20)</th>
+        <th>2nd<br>(10:20–11:20)</th>
+        <th>3rd<br>(11:20–12:00)</th>
+        <th class="break">Break<br>(12:00–12:40)</th>
+        <th>4th<br>(12:40–1:30)</th>
+        <th>5th<br>(1:30–2:20)</th>
+        <th>6th<br>(2:30–3:10)</th>
+        <th>7th<br>(3:10–4:00)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>English</td>
+        <td>Math</td>
+        <td>Chemistry</td>
+        <td class="break">Break</td>
+        <td>Lab</td>
+        <td></td>
+        <td></td>
+        <td>Physics</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td></td>
+        <td>Lab</td>
+        <td></td>
+        <td class="break">Break</td>
+        <td>English</td>
+        <td>Chemistry</td>
+        <td>Math</td>
+        <td>Sports</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Math</td>
+        <td>Physics</td>
+        <td>English</td>
+        <td class="break">Break</td>
+        <td>Chemistry</td>
+        <td></td>
+        <td>Library</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>Physics</td>
+        <td>English</td>
+        <td>Chemistry</td>
+        <td class="break">Break</td>
+        <td></td>
+        <td>Library</td>
+        <td></td>
+        <td>Math</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Physics</td>
+        <td>English</td>
+        <td>Chemistry</td>
+        <td class="break">Break</td>
+        <td></td>
+        <td>Library</td>
+        <td></td>
+        <td>Math</td>
+      </tr>
+      <tr>
+        <td class="holiday">Saturday</td>
+        <td colspan="8" class="holiday">Holiday</td>
+      </tr>
+      <tr>
+        <td class="holiday">Sunday</td>
+        <td colspan="8" class="holiday">Holiday</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
